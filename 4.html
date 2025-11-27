@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4</title>
+    <style>
+        table, th, td { border: 1px solid black; }
+        td, th { padding: 8px; }
+    </style>
+</head>
+<body>
+
+<table id="myTable"></table>
+
+<script>
+let source = [
+    { month: "Январь", amount: 20 },
+    { month: "Февраль", amount: 140 },
+    { month: "Март", amount: 115 },
+    { month: "Апрель", amount: 100 },
+    { month: "Март", amount: 80 },
+    { month: "Июнь", amount: 90 },
+    { month: "Июль", amount: 100 }
+];
+
+const table = document.getElementById("myTable");
+
+// перебираем массив source
+source.forEach(item => {
+    const tr = document.createElement("tr");
+
+    const tdMonth = document.createElement("td");
+    tdMonth.textContent = item.month;
+    tr.appendChild(tdMonth);
+
+    const tdAmount = document.createElement("td");
+    tdAmount.textContent = item.amount;
+    tr.appendChild(tdAmount);
+
+    table.appendChild(tr);
+});
+</script>
+
+</body>
+</html>
